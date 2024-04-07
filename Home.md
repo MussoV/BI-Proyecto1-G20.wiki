@@ -1,1 +1,4 @@
-Welcome to the BI-Proyecto1-G19 wiki!
+Wiki Proyecto 1 Grupo 20
+
+
+#ETAPA 1
